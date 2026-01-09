@@ -1,0 +1,19 @@
+<web-app>
+<servlet>
+  <servlet-name>orders</servlet-name>
+  <servlet-class>com.api.orders.OrdersServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+  <servlet-name>orders</servlet-name>
+  <url-pattern>/orders/*</url-pattern>
+</servlet-mapping>
+
+<servlet>
+  <servlet-name>items</servlet-name>
+  <servlet-class>com.api.orders.OrderItemsServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+  <servlet-name>items</servlet-name>
+  <url-pattern>/orders/*/items/*</url-pattern>
+</servlet-mapping>
+</web-app>
